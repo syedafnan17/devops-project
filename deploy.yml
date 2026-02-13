@@ -1,0 +1,9 @@
+---
+- hosts: minikube
+  tasks:
+    - name: Apply Deployment
+      command: kubectl apply -f deployment.yml
+
+    - name: Apply Service
+      command: kubectl apply -f service.yml
+
